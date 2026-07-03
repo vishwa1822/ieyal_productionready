@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Products — Ownchat, Owncart, OwnRewards & OwnTask | iEYAL Solutions</title>
+<meta name="description" content="Explore iEYAL's ecosystem of WhatsApp-native tools built for small and medium businesses — chat, commerce, loyalty, and operations, all connected.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative;}
+  .flow-line{position:absolute;top:38px;left:60px;right:60px;height:2px;background:rgba(26,19,48,.08);z-index:0;}
+  .flow-line-fill{position:absolute;top:0;left:0;height:100%;width:0%;background:var(--gradient-brand);transition:width 1.4s var(--ease-luxe);}
+  .flow-line.visible .flow-line-fill{width:100%;}
+  .flow-node{position:relative;z-index:1;padding:0 16px;text-align:left;}
+  .flow-num{width:76px;height:76px;border-radius:50%;background:#fff;border:1px solid rgba(26,19,48,.08);display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-card);margin-bottom:20px;font-family:'Manrope';font-weight:800;font-size:22px;color:var(--accent-2);}
+  .flow-node h3{font-size:17px;margin-bottom:8px;} .flow-node p{font-size:14px;color:var(--ink-500);line-height:1.55;margin-bottom:8px;}
+  .flow-node .outcome{font-size:12.5px;font-weight:700;color:var(--accent-2);}
+  @media(max-width:900px){.flow{grid-template-columns:1fr;gap:36px;}.flow-line{display:none;}}
+  .prow{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:56px 0;border-bottom:1px solid rgba(26,19,48,.08);}
+  .prow:last-child{border-bottom:none;}
+  .prow.reverse .prow-visual{order:2;}
+  @media(max-width:900px){.prow{grid-template-columns:1fr;gap:28px;}.prow.reverse .prow-visual{order:0;}}
+  .prow-visual{border-radius:var(--radius-lg);padding:40px;min-height:220px;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Manrope';font-weight:800;font-size:20px;text-align:center;}
+  .prow-1{background:linear-gradient(120deg,#1FA2B0,#0D6E86);}
+  .prow-2{background:linear-gradient(120deg,#EC1B5A,#B4123F);}
+  .prow-3{background:linear-gradient(120deg,#7A1FA6,#4B1170);}
+  .prow-4{background:linear-gradient(120deg,#16A34A,#0A6E33);}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="index.html" class="logo">
+      <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C7 3 3 6.8 3 11.5c0 2.4 1.1 4.6 2.9 6.1L5 21l3.7-1.6c1 .3 2.1.5 3.3.5 5 0 9-3.8 9-8.5S17 3 12 3z" fill="white"/></svg></span>
+      IEYAL Solutions
+    </a>
+    <div class="nav-links">
+      <a href="products.html" class="active">Products</a>
+      <a href="industries.html">Solutions</a>
+      <a href="about.html">Company</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="contact.html" class="nav-cta">Book a Demo</a>
+    <button class="nav-mobile-toggle" aria-label="Menu">☰</button>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot"></span>The Ecosystem</span>
+      <h1>One Ecosystem, Four Ways to Grow</h1>
+      <p class="sub">Chat. Sell. Reward. Organize. All connected, all built for small businesses.</p>
+      <p class="support">Every iEYAL product shares the same messaging-first, AI-driven foundation — so you can start with one and add the next without switching platforms.</p>
+      <div class="cta-row"><a href="contact.html" class="btn-primary">Book a Demo</a></div>
+    </div>
+  </section>
+
+  <section class="on-tint">
+    <div class="wrap">
+      <div class="prow reveal">
+        <div>
+          <span class="status-badge live-badge">Live</span>
+          <h2 style="margin:14px 0 12px;">WhatsApp Automation, CRM & Campaigns — All in One</h2>
+          <p style="color:var(--ink-500);line-height:1.7;margin-bottom:16px;">Automate conversations, manage your team inbox, and run broadcast campaigns — without juggling three separate tools.</p>
+          <ul class="bullet-list" style="margin-bottom:20px;"><li>Drag-and-drop Flow Builder</li><li>Team Inbox</li><li>Auto Replies</li><li>Broadcasts</li></ul>
+          <a href="ownchat.html" class="btn-secondary">Explore Ownchat →</a>
+        </div>
+        <div class="prow-visual prow-1">Ownchat<br><span style="font-size:13px;font-weight:500;opacity:.85;">Inbox &amp; Automation</span></div>
+      </div>
+
+      <div class="prow reverse reveal">
+        <div>
+          <span class="status-badge beta-badge">Beta</span>
+          <h2 style="margin:14px 0 12px;">A Shopify Alternative Built for India-First Commerce</h2>
+          <p style="color:var(--ink-500);line-height:1.7;margin-bottom:16px;">Sell directly through WhatsApp with checkout, magic-link login, and location-aware menus — built for how India shops.</p>
+          <ul class="bullet-list" style="margin-bottom:20px;"><li>WhatsApp-based checkout</li><li>Magic link login</li><li>Location-aware menus</li></ul>
+          <a href="owncart.html" class="btn-secondary">Explore Owncart →</a>
+        </div>
+        <div class="prow-visual prow-2">Owncart<br><span style="font-size:13px;font-weight:500;opacity:.85;">Checkout &amp; Commerce</span></div>
+      </div>
+
+      <div class="prow reveal">
+        <div>
+          <span class="status-badge beta-badge">Beta</span>
+          <h2 style="margin:14px 0 12px;">Smart Loyalty and Feedback Journeys on WhatsApp</h2>
+          <p style="color:var(--ink-500);line-height:1.7;margin-bottom:16px;">Turn one-time buyers into repeat customers with automated cashback, feedback, and referral flows.</p>
+          <ul class="bullet-list" style="margin-bottom:20px;"><li>Cashback system</li><li>Automated feedback</li><li>Referral journeys</li></ul>
+          <a href="ownrewards.html" class="btn-secondary">Explore OwnRewards →</a>
+        </div>
+        <div class="prow-visual prow-3">OwnRewards<br><span style="font-size:13px;font-weight:500;opacity:.85;">Loyalty &amp; Feedback</span></div>
+      </div>
+
+      <div class="prow reverse reveal">
+        <div>
+          <span class="status-badge beta-badge">Beta</span>
+          <h2 style="margin:14px 0 12px;">Organize Everything. Automate the Rest.</h2>
+          <p style="color:var(--ink-500);line-height:1.7;margin-bottom:16px;">Give your team custom workflows, recurring tasks, and SLA tracking — without spreadsheets or missed deadlines.</p>
+          <ul class="bullet-list" style="margin-bottom:20px;"><li>Custom Workflows</li><li>Recurring Tasks</li><li>SLA Tracking</li><li>Team Collaboration</li></ul>
+          <a href="owntask.html" class="btn-secondary">Explore OwnTask →</a>
+        </div>
+        <div class="prow-visual prow-4">OwnTask<br><span style="font-size:13px;font-weight:500;opacity:.85;">Workflows &amp; SLAs</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">How the Ecosystem Connects</div>
+        <h2>One Customer Journey. Four Products Working in Sequence.</h2>
+        <p>A customer messages you on Ownchat, completes checkout through Owncart, earns rewards through OwnRewards, and your team manages the fulfillment through OwnTask — all without the customer ever leaving the conversation, and without your team switching tools.</p>
+      </div>
+      <div class="flow reveal">
+        <div class="flow-line" id="flowLine"><div class="flow-line-fill"></div></div>
+        <div class="flow-node"><div class="flow-num">01</div><h3>Ownchat</h3><p>Routes, auto-replies, and hands off conversations.</p><div class="outcome">No missed conversations</div></div>
+        <div class="flow-node"><div class="flow-num">02</div><h3>Owncart</h3><p>Conversation becomes an order, checkout happens in-chat.</p><div class="outcome">Sales close where the chat is</div></div>
+        <div class="flow-node"><div class="flow-num">03</div><h3>OwnRewards</h3><p>Auto-enrolls customers in cashback and feedback flows.</p><div class="outcome">Repeat customers, no extra effort</div></div>
+        <div class="flow-node"><div class="flow-num">04</div><h3>OwnTask</h3><p>Team manages fulfillment, SLAs, and follow-ups.</p><div class="outcome">Nothing falls through the cracks</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-tint">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="kicker">Compare</div>
+        <h2>Which Product Do You Need?</h2>
+      </div>
+      <div class="table-scroll reveal">
+        <table class="compare-table">
+          <thead><tr><th>I want to...</th><th class="center">Ownchat</th><th class="center">Owncart</th><th class="center">OwnRewards</th><th class="center">OwnTask</th></tr></thead>
+          <tbody>
+            <tr><td>Automate WhatsApp conversations</td><td class="center check">✓</td><td class="center"></td><td class="center"></td><td class="center"></td></tr>
+            <tr><td>Sell products online</td><td class="center"></td><td class="center check">✓</td><td class="center"></td><td class="center"></td></tr>
+            <tr><td>Build customer loyalty &amp; referrals</td><td class="center"></td><td class="center"></td><td class="center check">✓</td><td class="center"></td></tr>
+            <tr><td>Manage team tasks &amp; SLAs</td><td class="center"></td><td class="center"></td><td class="center"></td><td class="center check">✓</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:18px;"><a href="contact.html" class="btn-secondary">Not sure which product fits? Talk to us →</a></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <h2>Start With the Product You Need Most</h2>
+        <div class="cta-band-row">
+          <a href="contact.html" class="btn-primary">Book a Demo</a>
+          <a href="contact.html" class="btn-secondary">Talk to Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="siteFooter"></footer>
+<script src="main.js"></script>
+<script src="footer.js"></script>
+</body>
+</html>

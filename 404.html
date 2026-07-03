@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page Not Found | iEYAL Solutions</title>
+<meta name="description" content="The page you're looking for doesn't exist. Let's get you back on track.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .notfound{min-height:70vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 0;}
+  .notfound-inner{max-width:520px;opacity:0;animation:fadeUp .7s var(--ease-luxe) forwards;}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:translateY(0);}}
+  .compass{width:88px;height:88px;margin:0 auto 26px;}
+  .search-bar{display:flex;gap:8px;margin:26px 0;}
+  .search-bar input{flex:1;padding:13px 16px;border-radius:999px;border:1px solid rgba(26,19,48,.14);font-family:inherit;font-size:14px;}
+  .search-bar button{padding:13px 20px;border-radius:999px;background:var(--gradient-brand);color:#fff;font-weight:700;font-size:14px;}
+  .quick-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px;}
+  .quick-links a{font-size:13.5px;font-weight:600;color:var(--ink-500);padding:8px 14px;border-radius:999px;border:1px solid rgba(26,19,48,.1);}
+  .quick-links a:hover{color:var(--ink-900);border-color:rgba(26,19,48,.25);}
+</style>
+</head>
+<body>
+
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="index.html" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3C7 3 3 6.8 3 11.5c0 2.4 1.1 4.6 2.9 6.1L5 21l3.7-1.6c1 .3 2.1.5 3.3.5 5 0 9-3.8 9-8.5S17 3 12 3z" fill="white"/></svg></span>IEYAL Solutions</a>
+    <div class="nav-links"><a href="products.html">Products</a><a href="industries.html">Solutions</a><a href="about.html">Company</a><a href="contact.html">Contact</a></div>
+    <a href="contact.html" class="nav-cta">Book a Demo</a>
+    <button class="nav-mobile-toggle" aria-label="Menu">☰</button>
+  </nav>
+</header>
+
+<main>
+  <section class="notfound">
+    <div class="wrap">
+      <div class="notfound-inner">
+        <svg class="compass" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="42" stroke="url(#g)" stroke-width="4"/>
+          <path d="M50 30 L58 50 L50 70 L42 50 Z" fill="#EC1B5A" opacity=".85"/>
+          <defs><linearGradient id="g" x1="0" y1="0" x2="100" y2="100"><stop stop-color="#EC1B5A"/><stop offset="1" stop-color="#7A1FA6"/></linearGradient></defs>
+        </svg>
+        <h1 style="font-size:clamp(28px,4vw,40px);margin-bottom:14px;">This Page Took a Wrong Turn</h1>
+        <p style="color:var(--ink-500);font-size:15.5px;line-height:1.6;">The page you're looking for doesn't exist — but here's where you probably wanted to go. Even the best-organized ecosystems have a broken link now and then. Let's get you back on track.</p>
+        <div class="search-bar">
+          <input type="text" placeholder="Search iEYAL Solutions" aria-label="Search">
+          <button type="button">Search</button>
+        </div>
+        <div class="cta-row" style="justify-content:center;">
+          <a href="index.html" class="btn-primary">Go to Homepage</a>
+          <a href="products.html" class="btn-secondary">Explore Products</a>
+        </div>
+        <div class="quick-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="industries.html">Solutions</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="siteFooter"></footer>
+<script src="main.js"></script>
+<script src="footer.js"></script>
+</body>
+</html>
