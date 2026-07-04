@@ -1,0 +1,460 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    @apply bg-surface text-ink font-sans antialiased;
+    background-color: #FEFCFA;
+    background-image:
+      radial-gradient(circle at 10% 20%, rgba(140, 29, 64, 0.02), transparent 42%),
+      radial-gradient(circle at 90% 15%, rgba(196, 139, 90, 0.015), transparent 38%),
+      radial-gradient(circle at 80% 80%, rgba(117, 98, 228, 0.015), transparent 45%),
+      radial-gradient(circle at 18% 72%, rgba(198, 93, 123, 0.02), transparent 36%),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.003'/%3E%3C/svg%3E");
+    background-attachment: fixed;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-semibold text-ink tracking-tight;
+  }
+
+  ::selection {
+    @apply bg-accent/30 text-ink;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-accent/60 ring-offset-2 ring-offset-surface;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-20 md:py-28 lg:py-32;
+  }
+
+  .section-padding-sm {
+    @apply py-14 md:py-20;
+  }
+
+  .surface-card {
+    @apply rounded-2xl border border-border bg-surface-100 shadow-card;
+  }
+
+  .surface-elevated {
+    @apply rounded-2xl border border-border-strong bg-surface-200 shadow-elevated;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-ink via-ink-secondary to-accent-400 bg-clip-text text-transparent;
+  }
+
+  .link-underline {
+    @apply relative inline-block;
+  }
+
+  .link-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-0 h-px w-0 bg-accent transition-all duration-300 ease-premium;
+  }
+
+  .link-underline:hover::after {
+    @apply w-full;
+  }
+
+  .grid-bg {
+    @apply bg-grid-pattern bg-grid;
+  }
+
+  .glow-top {
+    @apply bg-radial-glow;
+  }
+
+  .glow-bottom {
+    @apply bg-radial-glow-bottom;
+  }
+
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes orb-float-slow {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  33% {
+    transform: translate3d(30px, -55px, 0) scale(1.05);
+  }
+
+  66% {
+    transform: translate3d(-20px, 20px, 0) scale(0.95);
+  }
+
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes orb-float-medium {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate3d(-40px, 40px, 0) scale(0.98);
+  }
+
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes orb-float-reverse {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  33% {
+    transform: translate3d(-30px, 30px, 0) scale(1.03);
+  }
+
+  66% {
+    transform: translate3d(40px, -20px, 0) scale(0.97);
+  }
+
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes orb-float-fast {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate3d(25px, -25px, 0) scale(1.02);
+  }
+
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-orb-float-slow {
+  animation: orb-float-slow 25s infinite ease-in-out;
+  will-change: transform;
+}
+
+.animate-orb-float-medium {
+  animation: orb-float-medium 20s infinite ease-in-out;
+  will-change: transform;
+}
+
+.animate-orb-float-reverse {
+  animation: orb-float-reverse 22s infinite ease-in-out;
+  will-change: transform;
+}
+
+.animate-orb-float-fast {
+  animation: orb-float-fast 18s infinite ease-in-out;
+  will-change: transform;
+}
+
+@keyframes marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-33.3333%, 0, 0);
+  }
+}
+
+@keyframes marquee-right {
+  0% {
+    transform: translate3d(-33.3333%, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-marquee-left-slow {
+  animation: marquee-left 65s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-left-fast {
+  animation: marquee-left 45s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-right-slow {
+  animation: marquee-right 65s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-right-fast {
+  animation: marquee-right 45s linear infinite;
+  will-change: transform;
+}
+
+/* World-Class SaaS Enterprise 'Start Your Project' Button Design System (Single-Tone Burgundy) */
+.start-project-btn {
+  position: relative;
+  overflow: hidden;
+  height: 64px !important;
+  border-radius: 20px !important;
+  padding: 0 40px !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+  color: #FFFFFF !important;
+  white-space: nowrap !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-direction: row !important;
+  width: auto !important;
+  min-width: max-content !important;
+  background:
+    radial-gradient(circle at var(--mouse-x, 15%) var(--mouse-y, 25%), rgba(255, 255, 255, 0.12) 0%, transparent 60%),
+    linear-gradient(to bottom, #8C1D40 0%, #751431 100%) !important;
+  border-top: 1.5px solid rgba(255, 255, 255, 0.2) !important;
+  border-bottom: none !important;
+  border-left: none !important;
+  border-right: none !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 4px 14px rgba(0, 0, 0, 0.08),
+    0 1px 3px rgba(0, 0, 0, 0.05) !important;
+  transition: transform 260ms cubic-bezier(.22, 1, .36, 1), box-shadow 260ms cubic-bezier(.22, 1, .36, 1) !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2) !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .start-project-btn:hover {
+    transform: translateY(-3px) scale(1.02) !important;
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.25),
+      0 6px 20px rgba(0, 0, 0, 0.12),
+      0 2px 6px rgba(0, 0, 0, 0.08) !important;
+  }
+}
+
+.start-project-btn:active {
+  transform: translateY(-1px) scale(0.98) !important;
+  transition: transform 120ms cubic-bezier(.22, 1, .36, 1) !important;
+}
+
+/* Custom Glossy Shine Sweep Effect */
+.start-project-btn::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.08) 50%,
+      rgba(255, 255, 255, 0) 100%);
+  transform: skewX(-25deg);
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .start-project-btn::after {
+    animation: shine-sweep 9s infinite cubic-bezier(.22, 1, .36, 1);
+  }
+
+  .start-project-btn:hover::after {
+    animation: shine-sweep-hover 1.2s cubic-bezier(.22, 1, .36, 1) forwards;
+  }
+}
+
+@keyframes shine-sweep {
+  0% {
+    left: -150%;
+  }
+
+  15% {
+    left: 200%;
+  }
+
+  100% {
+    left: 200%;
+  }
+}
+
+@keyframes shine-sweep-hover {
+  0% {
+    left: -150%;
+  }
+
+  100% {
+    left: 200%;
+  }
+}
+
+.start-project-btn:hover .start-project-arrow {
+  transform: translateX(6px) !important;
+}
+
+/* Premium 9-Layer Ambient Studio Backdrop System */
+.ambient-backdrop-container {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    linear-gradient(135deg, #FEF9F3 0%, transparent 65%),
+    linear-gradient(225deg, #FFF0F3 0%, transparent 60%),
+    linear-gradient(315deg, #FFF0F3 0%, transparent 60%),
+    linear-gradient(45deg, #FEF9F3 0%, transparent 65%),
+    #FEFCFA !important;
+}
+
+/* Layer 7: Fine Premium Grain */
+.ambient-grain {
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  opacity: 0.003 !important;
+  mix-blend-mode: soft-light !important;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Layer 1: Large Ambient Gradient (behind product showcase on right) - Extra Blended */
+.ambient-layer-1 {
+  position: absolute;
+  top: -200px;
+  right: -300px;
+  width: 1600px;
+  height: 1600px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(178, 0, 55, 0.05) 0%, rgba(228, 45, 95, 0.02) 35%, transparent 70%) !important;
+  filter: blur(200px);
+  z-index: 1;
+  animation: ambient-float-1 38s ease-in-out infinite alternate;
+}
+
+/* Layer 2: Soft Crimson Atmosphere (behind hero illustration) - Extra Blended */
+.ambient-layer-2 {
+  position: absolute;
+  top: 150px;
+  right: -100px;
+  width: 900px;
+  height: 900px;
+  border-radius: 50%;
+  background: radial-gradient(circle at center, rgba(255, 95, 135, 0.02) 0%, rgba(170, 0, 55, 0.01) 40%, transparent 75%) !important;
+  filter: blur(260px);
+  z-index: 2;
+  opacity: 0.07;
+  animation: ambient-float-2 44s ease-in-out infinite alternate;
+}
+
+/* Layer 3: Champagne Highlight (behind the heading text) - Extra Blended */
+.ambient-layer-3 {
+  position: absolute;
+  top: 5%;
+  left: -150px;
+  width: 900px;
+  height: 900px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 246, 230, 0.5) 0%, rgba(254, 240, 215, 0.2) 40%, transparent 70%) !important;
+  filter: blur(220px);
+  z-index: 3;
+}
+
+/* Extra Layer: Lower-Left Cream Atmosphere - Extra Blended */
+.ambient-layer-left-bottom {
+  position: absolute;
+  bottom: -150px;
+  left: -200px;
+  width: 800px;
+  height: 800px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 250, 242, 0.5) 0%, rgba(254, 243, 225, 0.15) 45%, transparent 75%) !important;
+  filter: blur(200px);
+  z-index: 2;
+}
+
+/* Layer 4: Subtle Top Light sweep */
+.ambient-layer-4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 180px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.25), transparent) !important;
+  opacity: 0.11;
+  z-index: 4;
+}
+
+/* Layer 6: Edge Vignette (darken extreme edges) */
+.ambient-layer-6 {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, transparent 65%, rgba(76, 3, 15, 0.02) 100%) !important;
+  z-index: 5;
+}
+
+/* Layer 8: Invisible Focus Lighting (spotlight between heading & illustration) */
+.ambient-layer-8 {
+  position: absolute;
+  top: 25%;
+  left: 35%;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15) !important;
+  filter: blur(110px);
+  z-index: 8;
+}
+
+@keyframes ambient-float-1 {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(20px, 15px);
+  }
+}
+
+@keyframes ambient-float-2 {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  100% {
+    transform: translate(-15px, 20px);
+  }
+}
